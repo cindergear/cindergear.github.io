@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cindergear.github.io/sitemap.xml

@@ -1,32 +1,78 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><title>CinderGear - download</title>
+<html lang="en"><head><meta charset="utf-8"><title>CinderGear - free pixel roguelite for Windows and Linux</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="CinderGear: a pixel roguelite where your flame is your health and your ammo. Download for Windows or Linux.">
+<meta name="description" content="CinderGear is a free pixel roguelite where your flame is your health and your ammo. 50 floors, 36 flames, LAN co-op, a map builder. Download for Windows or Linux.">
+<meta property="og:title" content="CinderGear - free pixel roguelite"><meta property="og:description" content="Your flame is your health and your ammo. Download for Windows or Linux.">
+<meta property="og:type" content="website"><meta property="og:image" content="shots/play2.png">
 <style>
 html,body{margin:0;background:#000}
 body{min-height:100vh}
-canvas{display:block;margin:0 auto;image-rendering:pixelated;image-rendering:crisp-edges;cursor:default;outline:none}
-.sr{position:absolute;left:-9999px}
+canvas{display:block;margin:0 auto;cursor:none;image-rendering:pixelated;image-rendering:crisp-edges;outline:none}
+.sr{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 </style></head><body>
-<canvas id="c" width="256" height="700" tabindex="0"></canvas>
-<nav class="sr"><a href="https://github.com/FriiBerd-Development/CinderGear/releases/latest/download/CinderGear-Setup.exe">Download for Windows</a>
+<canvas id="c" width="256" height="224" tabindex="0" role="img" aria-label="CinderGear download page"></canvas>
+<main class="sr"><h1>CinderGear</h1><p>A free pixel roguelite where your flame is your health and your ammo.</p>
+<nav><a href="https://github.com/FriiBerd-Development/CinderGear/releases/latest/download/CinderGear-Setup.exe">Download for Windows</a>
 <a href="https://github.com/FriiBerd-Development/CinderGear/releases/latest/download/CinderGear-linux-x64.AppImage">Download for Linux (AppImage)</a>
 <a href="https://github.com/FriiBerd-Development/CinderGear/releases/latest/download/CinderGear-linux-x64.deb">Download for Linux (.deb)</a>
 <a href="https://github.com/FriiBerd-Development/CinderGear/releases/latest">All releases</a>
 <a href="https://github.com/FriiBerd-Development/CinderGear">Source code</a></nav>
+<h2>The Premise</h2>
+<p>You are unit-09, a tiny flame in a robot shell. fifty floors of an abandoned reactor stand between you and the surface. the catch: your fuel is both your health and your ammo. every shot, dash and ability burns it, every hit drains it, and the only way to refill is to stand next to a fire.</p>
+<p>So you cannot just spray and pray. you pick your fights, light braziers and camps to restore fuel, melt ice and iron grates, blow up barrels next to enemies and dash through trouble.</p>
+<h2>Features</h2>
+<ul><li>50 floors, 10 bosses, 5 biomes</li><li>36 flames with 3 abilities each</li><li>Roguelike and fast paced modes</li><li>Lan co-op with 8 duo combos</li><li>51 upgrades and 6 mutators</li><li>Built-in map builder and map lab</li><li>Daily run, endless and boss rush</li><li>16 achievements and a lore book</li></ul>
+<h2>Game Modes</h2>
+<h3>Singleplayer</h3><p>The classic run. 50 floors with a shop between each. pick a start floor and seed, then see how deep you get.</p>
+<h3>Roguelike</h3><p>15 levels and one life. mini-bosses, big bosses and salvage fuel from every kill. no second chances.</p>
+<h3>Fast Paced</h3><p>Every floor is one bright arena. no darkness, no wandering. just waves, obstacles and a fuel drain that never lets up.</p>
+<p>More modes in the hub: daily run (same seed for everyone today), endless (keep going past floor 50), boss rush (only boss floors), campaign (chain your own maps) and a short tutorial.</p>
+<h2>The Flames</h2>
+<p>36 playable flames in four families. tap one to see its perk and abilities. unlock them with shards you earn every run.</p>
+<ul><li>Amber Spark: Balanced core (+0)</li><li>Cobalt Core: +25 fuel &amp; piercing</li><li>Wildfire: +20% spd &amp; cheap dash</li><li>Void Plasma: 2x dmg / -20 max fuel</li><li>Solar Crown: 2x dmg + piercing +25 fuel</li><li>Prism Lens: Split shot / -10% dmg</li><li>Leech Ember: Kills refuel / -10 fuel</li><li>Tempest: Fast fire / -10 fuel</li><li>Phosphor: White fire. hits ignite</li><li>Kid Nova: Almost invincible. 5x dmg. bouncy</li><li>Astro-Bismuth: Tanky shard fan. dodges shots</li><li>Tritium: Glows in the dark. irradiates</li><li>Void-Carbon: Graphite fast / diamond heavy</li><li>Oganesson: Unstable. burst then collapse</li><li>Singularity: Eats enemy shots to grow</li><li>Quark: Phases away from one hit</li><li>Aether-Uranium: Slow 8 dmg piercing rounds</li><li>Pulsar: On-beat shots hit harder</li><li>Hydrarg: Liquid metal. poisonous. tough</li><li>Aqua Regia: Dissolves armor with acid</li><li>Cryo-Nitrox: Icy slows. brittle targets</li><li>Gallium: Solid at range. molten up close</li><li>Ferro: Scrap feeds his damage</li><li>Alkahest: Universal solvent. no slows</li><li>Bromine: Toxic vapor. thirsty burner</li><li>Viscous: Huge slow tar blob</li><li>Lumen-Ooze: Glow trail heals and marks</li><li>Radon: Creeping radiation zones</li><li>Xenon: Strobing afterimages</li><li>Fluorine: Hard hitting and hungry</li><li>Aero-Helium: Fast and light. knocks back</li><li>Ozone: Shocks jump between foes</li><li>Krypton: Heavy shield wall</li><li>Argon: Immovable. cannot dash</li><li>Sulfur-Hex: Heavy gas slows everything</li><li>Neon: Fastest. leaves plasma trails</li></ul>
+<h2>Abilities</h2>
+<ul><li>Key 1 skill: your quick trick</li><li>Key 2 utility: move, shield or control</li><li>Key 3 ultimate: charges as you fight</li><li>Or click the bar at the bottom</li></ul>
+<p>Hits apply status effects like burn, freeze, shock, poison, stun and root. bosses resist the harshest ones, so you cannot stun-lock them.</p>
+<h2>Duo Combos</h2>
+<p>In lan co-op some flame pairs combine. hit a target with both and it takes double damage from the payoff.</p>
+<ul><li>Sub-Zero Anvil: Cryo-Nitrox + Sulfur-Hex</li><li>Hawking Bomb: Singularity + Oganesson</li><li>Boiling Tar-Pit: Phosphor + Viscous</li><li>Echolocating Artillery: Pulsar + Aether-Uranium</li><li>Corrosive Circuit: Aqua Regia + Xenon</li><li>Magnetic Shrapnel: Astro-Bismuth + Ferro</li><li>Color-Charged Circuit: Neon + Quark</li><li>Asphyxiation Zone: Bromine + Radon</li></ul>
+<h2>The Descent</h2>
+<ul><li>The Soot Works: Clockwork foundries</li><li>Brine Aqueducts: Flooded cryo-chambers</li><li>Voltaic Foundry: High-voltage grid</li><li>Obsidian Kilns: Scorched magma forges</li><li>The Aether Core: Royal reactor sanctum</li></ul>
+<p>A boss waits every five floors.</p>
+<ul><li>Floor 5: Iron Warden</li><li>Floor 10: The Crown Warden</li><li>Floor 15: Brine Leviathan</li><li>Floor 20: Cryo-Matriarch</li><li>Floor 25: Volt Sovereign</li><li>Floor 30: Grand Inquisitor</li><li>Floor 35: Magma Behemoth</li><li>Floor 40: Aether Weaver</li><li>Floor 45: Omega Sentinel</li><li>Floor 50: The Prime Igniter</li></ul>
+<h2>Upgrades And Mutators</h2>
+<p>Spend gems between floors in the tinker shop. 51 upgrades bend the rules: blue flame doubles damage and melts grates, blazing trail makes dashes cheap and leaves fire behind, expanded core adds fuel.</p>
+<p>Want a harder run? turn on mutators: glass cannon, no dash, swarm, starved, iron hide and pricey shop.</p>
+<h2>Screenshots</h2>
+<h2>Build Your Own Maps</h2>
+<ul><li>Paint maps in the live builder</li><li>Or tweak the generator in map lab</li><li>A live check proves the exit can be reached</li><li>30 save slots and share codes</li><li>Chain up to 10 maps into a campaign</li></ul>
+<h2>Controls</h2>
+<ul><li>WASD / ARROWS: Move</li><li>MOUSE / J: Aim and shoot</li><li>HOLD FIRE: Charged shot</li><li>SPACE / RIGHT CLICK: Dash</li><li>1  2  3: Abilities</li><li>E: Use / read</li><li>P / ESC: Pause</li><li>N  T  V: Map and missions</li><li>L: Lore book</li><li>F: Fullscreen</li></ul>
+<p>All keys can be remapped in settings.</p>
+<h2>How To Install</h2>
+<p>Windows: download cindergear-setup.exe and run it. it is not code-signed yet, so windows may warn you. click more info, then run anyway. choose just me if you have no admin rights.</p>
+<p>Linux: grab the appimage, make it executable and run it. on debian, ubuntu or mint you can use the .deb instead.</p>
+<p>The app updates the game itself each time you launch it and works offline with the last copy.</p>
+<h2>Faq</h2>
+<h3>Is it free?</h3><p>Yes. free and open source.</p><h3>Can i play in a browser?</h3><p>No. the game is a desktop app for windows and linux.</p><h3>How does co-op work?</h3><p>Over the same wi-fi. the host picks a password and shares a 12-digit code.</p><h3>Where are my saves?</h3><p>In a cindergear file on your pc. use the save button to back it up.</p><h3>Mac support?</h3><p>Not yet.</p>
+<h2>What&#x27;S New In V11</h2>
+<ul><li>28 new flames, 36 in total</li><li>3 abilities and status effects</li><li>Duo combos in co-op</li><li>Roguelike and fast paced modes</li><li>New start screen</li><li>Touch controls and web version removed</li></ul></main>
 <script>
 const R='https://github.com/FriiBerd-Development/CinderGear/releases/latest',D=R+'/download/';
 const PAL=['#000000','#1D2B53','#7E2553','#008751','#AB5236','#5F574F','#C2C3C7','#FFF1E8','#FF004D','#FFA300','#FFEC27','#00E436','#29ADFF','#83769C','#FF77A8','#FFCCAA'];
 const FONT={A:[14,17,31,17,17],B:[30,17,30,17,30],C:[15,16,16,16,15],D:[30,17,17,17,30],E:[31,16,30,16,31],F:[31,16,30,16,16],G:[15,16,19,17,15],H:[17,17,31,17,17],I:[31,4,4,4,31],J:[7,2,2,18,12],K:[17,18,28,18,17],L:[16,16,16,16,31],M:[17,27,21,17,17],N:[17,25,21,19,17],O:[14,17,17,17,14],P:[30,17,30,16,16],Q:[14,17,21,18,13],R:[30,17,30,18,17],S:[15,16,14,1,30],T:[31,4,4,4,4],U:[17,17,17,17,14],V:[17,17,17,10,4],W:[17,17,21,27,17],X:[17,10,4,10,17],Y:[17,10,4,4,4],Z:[31,2,4,8,31],
 '0':[14,19,21,25,14],'1':[4,12,4,4,14],'2':[30,1,14,16,31],'3':[30,1,6,1,30],'4':[18,18,31,2,2],'5':[31,16,30,1,30],'6':[14,16,30,17,14],'7':[31,1,2,4,4],'8':[14,17,14,17,14],'9':[14,17,15,1,14],
 ':':[0,4,0,4,0],'-':[0,0,14,0,0],'/':[1,2,4,8,16],'!':[4,4,4,0,4],'+':[0,4,14,4,0],'%':[25,26,4,11,19],'.':[0,0,0,0,4],',':[0,0,0,4,8],'?':[14,17,2,0,4],"'":[4,4,0,0,0],'>':[8,4,2,4,8],'<':[2,4,8,4,2],'[':[14,8,8,8,14],']':[14,2,2,2,14],'(':[2,4,4,4,2],')':[8,4,4,4,8],'&':[12,18,13,18,13],'=':[0,14,0,14,0],'~':[0,13,22,0,0],'_':[0,0,0,0,31]};
-const W=256,H=700,cv=document.getElementById('c'),ctx=cv.getContext('2d');
+const DATA={"C": [["h", "THE PREMISE"], ["p", "YOU ARE UNIT-09, A TINY FLAME IN A ROBOT SHELL. FIFTY FLOORS OF AN ABANDONED REACTOR STAND BETWEEN YOU AND THE SURFACE. THE CATCH: YOUR FUEL IS BOTH YOUR HEALTH AND YOUR AMMO. EVERY SHOT, DASH AND ABILITY BURNS IT, EVERY HIT DRAINS IT, AND THE ONLY WAY TO REFILL IS TO STAND NEXT TO A FIRE."], ["p", "SO YOU CANNOT JUST SPRAY AND PRAY. YOU PICK YOUR FIGHTS, LIGHT BRAZIERS AND CAMPS TO RESTORE FUEL, MELT ICE AND IRON GRATES, BLOW UP BARRELS NEXT TO ENEMIES AND DASH THROUGH TROUBLE."], ["h", "FEATURES"], ["ul", ["50 FLOORS, 10 BOSSES, 5 BIOMES", "36 FLAMES WITH 3 ABILITIES EACH", "ROGUELIKE AND FAST PACED MODES", "LAN CO-OP WITH 8 DUO COMBOS", "51 UPGRADES AND 6 MUTATORS", "BUILT-IN MAP BUILDER AND MAP LAB", "DAILY RUN, ENDLESS AND BOSS RUSH", "16 ACHIEVEMENTS AND A LORE BOOK"]], ["h", "GAME MODES"], ["card", "SINGLEPLAYER", 8, "THE CLASSIC RUN. 50 FLOORS WITH A SHOP BETWEEN EACH. PICK A START FLOOR AND SEED, THEN SEE HOW DEEP YOU GET."], ["card", "ROGUELIKE", 11, "15 LEVELS AND ONE LIFE. MINI-BOSSES, BIG BOSSES AND SALVAGE FUEL FROM EVERY KILL. NO SECOND CHANCES."], ["card", "FAST PACED", 9, "EVERY FLOOR IS ONE BRIGHT ARENA. NO DARKNESS, NO WANDERING. JUST WAVES, OBSTACLES AND A FUEL DRAIN THAT NEVER LETS UP."], ["p", "MORE MODES IN THE HUB: DAILY RUN (SAME SEED FOR EVERYONE TODAY), ENDLESS (KEEP GOING PAST FLOOR 50), BOSS RUSH (ONLY BOSS FLOORS), CAMPAIGN (CHAIN YOUR OWN MAPS) AND A SHORT TUTORIAL."], ["h", "THE FLAMES"], ["p", "36 PLAYABLE FLAMES IN FOUR FAMILIES. TAP ONE TO SEE ITS PERK AND ABILITIES. UNLOCK THEM WITH SHARDS YOU EARN EVERY RUN."], ["flames"], ["h", "ABILITIES"], ["ul", ["KEY 1 SKILL: YOUR QUICK TRICK", "KEY 2 UTILITY: MOVE, SHIELD OR CONTROL", "KEY 3 ULTIMATE: CHARGES AS YOU FIGHT", "OR CLICK THE BAR AT THE BOTTOM"]], ["p", "HITS APPLY STATUS EFFECTS LIKE BURN, FREEZE, SHOCK, POISON, STUN AND ROOT. BOSSES RESIST THE HARSHEST ONES, SO YOU CANNOT STUN-LOCK THEM."], ["h", "DUO COMBOS"], ["p", "IN LAN CO-OP SOME FLAME PAIRS COMBINE. HIT A TARGET WITH BOTH AND IT TAKES DOUBLE DAMAGE FROM THE PAYOFF."], ["duos"], ["h", "THE DESCENT"], ["biomes"], ["p", "A BOSS WAITS EVERY FIVE FLOORS."], ["bosses"], ["h", "UPGRADES AND MUTATORS"], ["p", "SPEND GEMS BETWEEN FLOORS IN THE TINKER SHOP. 51 UPGRADES BEND THE RULES: BLUE FLAME DOUBLES DAMAGE AND MELTS GRATES, BLAZING TRAIL MAKES DASHES CHEAP AND LEAVES FIRE BEHIND, EXPANDED CORE ADDS FUEL."], ["p", "WANT A HARDER RUN? TURN ON MUTATORS: GLASS CANNON, NO DASH, SWARM, STARVED, IRON HIDE AND PRICEY SHOP."], ["h", "SCREENSHOTS"], ["shots"], ["h", "BUILD YOUR OWN MAPS"], ["ul", ["PAINT MAPS IN THE LIVE BUILDER", "OR TWEAK THE GENERATOR IN MAP LAB", "A LIVE CHECK PROVES THE EXIT CAN BE REACHED", "30 SAVE SLOTS AND SHARE CODES", "CHAIN UP TO 10 MAPS INTO A CAMPAIGN"]], ["h", "CONTROLS"], ["keys", [["WASD / ARROWS", "MOVE"], ["MOUSE / J", "AIM AND SHOOT"], ["HOLD FIRE", "CHARGED SHOT"], ["SPACE / RIGHT CLICK", "DASH"], ["1  2  3", "ABILITIES"], ["E", "USE / READ"], ["P / ESC", "PAUSE"], ["N  T  V", "MAP AND MISSIONS"], ["L", "LORE BOOK"], ["F", "FULLSCREEN"]]], ["p", "ALL KEYS CAN BE REMAPPED IN SETTINGS."], ["h", "HOW TO INSTALL"], ["p", "WINDOWS: DOWNLOAD CINDERGEAR-SETUP.EXE AND RUN IT. IT IS NOT CODE-SIGNED YET, SO WINDOWS MAY WARN YOU. CLICK MORE INFO, THEN RUN ANYWAY. CHOOSE JUST ME IF YOU HAVE NO ADMIN RIGHTS."], ["p", "LINUX: GRAB THE APPIMAGE, MAKE IT EXECUTABLE AND RUN IT. ON DEBIAN, UBUNTU OR MINT YOU CAN USE THE .DEB INSTEAD."], ["p", "THE APP UPDATES THE GAME ITSELF EACH TIME YOU LAUNCH IT AND WORKS OFFLINE WITH THE LAST COPY."], ["h", "FAQ"], ["qa", [["IS IT FREE?", "YES. FREE AND OPEN SOURCE."], ["CAN I PLAY IN A BROWSER?", "NO. THE GAME IS A DESKTOP APP FOR WINDOWS AND LINUX."], ["HOW DOES CO-OP WORK?", "OVER THE SAME WI-FI. THE HOST PICKS A PASSWORD AND SHARES A 12-DIGIT CODE."], ["WHERE ARE MY SAVES?", "IN A CINDERGEAR FILE ON YOUR PC. USE THE SAVE BUTTON TO BACK IT UP."], ["MAC SUPPORT?", "NOT YET."]]], ["h", "WHAT'S NEW IN V11"], ["ul", ["28 NEW FLAMES, 36 IN TOTAL", "3 ABILITIES AND STATUS EFFECTS", "DUO COMBOS IN CO-OP", "ROGUELIKE AND FAST PACED MODES", "NEW START SCREEN", "TOUCH CONTROLS AND WEB VERSION REMOVED"]], ["cta"]], "fl": [{"id": "amber", "n": "AMBER SPARK", "cat": "flame", "d": "BALANCED CORE (+0)", "ab": []}, {"id": "cobalt", "n": "COBALT CORE", "cat": "flame", "d": "+25 FUEL & PIERCING", "ab": []}, {"id": "emerald", "n": "WILDFIRE", "cat": "flame", "d": "+20% SPD & CHEAP DASH", "ab": []}, {"id": "void", "n": "VOID PLASMA", "cat": "flame", "d": "2X DMG / -20 MAX FUEL", "ab": []}, {"id": "solar", "n": "SOLAR CROWN", "cat": "flame", "d": "2X DMG + PIERCING +25 FUEL", "ab": []}, {"id": "prism", "n": "PRISM LENS", "cat": "flame", "d": "SPLIT SHOT / -10% DMG", "ab": []}, {"id": "leech", "n": "LEECH EMBER", "cat": "flame", "d": "KILLS REFUEL / -10 FUEL", "ab": []}, {"id": "tempest", "n": "TEMPEST", "cat": "flame", "d": "FAST FIRE / -10 FUEL", "ab": []}, {"id": "phosphor", "n": "PHOSPHOR", "cat": "flame", "d": "WHITE FIRE. HITS IGNITE", "ab": ["FLARE BURST", "FLASHOVER", "WHITEOUT"]}, {"id": "nova", "n": "KID NOVA", "cat": "special", "d": "ALMOST INVINCIBLE. 5X DMG. BOUNCY", "ab": []}, {"id": "bismuth", "n": "ASTRO-BISMUTH", "cat": "special", "d": "TANKY SHARD FAN. DODGES SHOTS", "ab": ["MAGNETIC PULL", "HOVER", "PRISMATIC ARRAY"]}, {"id": "tritium", "n": "TRITIUM", "cat": "special", "d": "GLOWS IN THE DARK. IRRADIATES", "ab": ["SHADOWSTEP", "GLOW OUT", "HALF-LIFE"]}, {"id": "voidc", "n": "VOID-CARBON", "cat": "special", "d": "GRAPHITE FAST / DIAMOND HEAVY", "ab": ["COMPRESSION SLAM", "SWITCH FORM", "LONSDALEITE LATTICE"]}, {"id": "oganesson", "n": "OGANESSON", "cat": "special", "d": "UNSTABLE. BURST THEN COLLAPSE", "ab": ["DECAY BURST", "SYNTHESIS", "ISLAND OF STABILITY"]}, {"id": "singularity", "n": "SINGULARITY", "cat": "special", "d": "EATS ENEMY SHOTS TO GROW", "ab": ["GRAVITY WELL", "REDSHIFT", "HAWKING RADIATION"]}, {"id": "quark", "n": "QUARK", "cat": "special", "d": "PHASES AWAY FROM ONE HIT", "ab": ["CYCLE CHARGE", "PHASE SHIFT", "CONFINEMENT BREAK"]}, {"id": "aether", "n": "AETHER-URANIUM", "cat": "special", "d": "SLOW 8 DMG PIERCING ROUNDS", "ab": ["ENTRENCH", "TUNGSTEN SHELL", "ARMOR-PIERCING LINE"]}, {"id": "pulsar", "n": "PULSAR", "cat": "special", "d": "ON-BEAT SHOTS HIT HARDER", "ab": ["TEMPO SHIFT", "ECHO PING", "MAGNETAR BURST"]}, {"id": "hydrarg", "n": "HYDRARG", "cat": "liquid", "d": "LIQUID METAL. POISONOUS. TOUGH", "ab": ["ENGULF", "POOL FORM", "MERCURY TIDE"]}, {"id": "aquaregia", "n": "AQUA REGIA", "cat": "liquid", "d": "DISSOLVES ARMOR WITH ACID", "ab": ["GOLD LUNGE", "ACID VEIL", "ROYAL DISSOLUTION"]}, {"id": "cryonitrox", "n": "CRYO-NITROX", "cat": "liquid", "d": "ICY SLOWS. BRITTLE TARGETS", "ab": ["FLASH FREEZE", "COLD SNAP DASH", "ABSOLUTE ZERO"]}, {"id": "gallium", "n": "GALLIUM", "cat": "liquid", "d": "SOLID AT RANGE. MOLTEN UP CLOSE", "ab": ["JOINT LOCK", "MELT THROUGH", "EUTECTIC CASCADE"]}, {"id": "ferro", "n": "FERRO", "cat": "liquid", "d": "SCRAP FEEDS HIS DAMAGE", "ab": ["SPIKE WALL", "NEEDLE COAT", "MAGNETIC STORM"]}, {"id": "alkahest", "n": "ALKAHEST", "cat": "liquid", "d": "UNIVERSAL SOLVENT. NO SLOWS", "ab": ["WASH AWAY", "DILUTE", "UNIVERSAL FLOOD"]}, {"id": "bromine", "n": "BROMINE", "cat": "liquid", "d": "TOXIC VAPOR. THIRSTY BURNER", "ab": ["SINKHOLE", "VAPOR SURGE", "RED TIDE"]}, {"id": "viscous", "n": "VISCOUS", "cat": "liquid", "d": "HUGE SLOW TAR BLOB", "ab": ["TAR POOL", "TAR GRAB", "ASPHALT FLOOD"]}, {"id": "lumen", "n": "LUMEN-OOZE", "cat": "liquid", "d": "GLOW TRAIL HEALS AND MARKS", "ab": ["BIOLUME PULSE", "DEEP DIVE", "ABYSSAL BLOOM"]}, {"id": "radon", "n": "RADON", "cat": "gas", "d": "CREEPING RADIATION ZONES", "ab": ["SILENT ZONE", "SEEP", "FALLOUT"]}, {"id": "xenon", "n": "XENON", "cat": "gas", "d": "STROBING AFTERIMAGES", "ab": ["STROBE", "STROBE STEP", "PLASMA RAVE"]}, {"id": "fluorine", "n": "FLUORINE", "cat": "gas", "d": "HARD HITTING AND HUNGRY", "ab": ["CHAIN REACTION", "IGNITE AIR", "PERFLUOR BURST"]}, {"id": "helium", "n": "AERO-HELIUM", "cat": "gas", "d": "FAST AND LIGHT. KNOCKS BACK", "ab": ["UPDRAFT", "THERMAL LIFT", "ZERO-G"]}, {"id": "ozone", "n": "OZONE", "cat": "gas", "d": "SHOCKS JUMP BETWEEN FOES", "ab": ["TRIPLICATE", "PURIFY", "THUNDERHEAD"]}, {"id": "krypton", "n": "KRYPTON", "cat": "gas", "d": "HEAVY SHIELD WALL", "ab": ["INERT BARRIER", "BEACON OF AGGRO", "NOBLE BASTION"]}, {"id": "argon", "n": "ARGON", "cat": "gas", "d": "IMMOVABLE. CANNOT DASH", "ab": ["SLOW MARCH", "DIG IN", "ATMOSPHERIC CRUSH"]}, {"id": "sulfurhex", "n": "SULFUR-HEX", "cat": "gas", "d": "HEAVY GAS SLOWS EVERYTHING", "ab": ["GAS POCKET", "LOWERED PITCH", "DEAD AIR"]}, {"id": "neon", "n": "NEON", "cat": "gas", "d": "FASTEST. LEAVES PLASMA TRAILS", "ab": ["ARC LINE", "RED SHIFT", "LIGHTSPEED CIRCUIT"]}], "duos": [["SUB-ZERO ANVIL", "CRYO-NITROX + SULFUR-HEX"], ["HAWKING BOMB", "SINGULARITY + OGANESSON"], ["BOILING TAR-PIT", "PHOSPHOR + VISCOUS"], ["ECHOLOCATING ARTILLERY", "PULSAR + AETHER-URANIUM"], ["CORROSIVE CIRCUIT", "AQUA REGIA + XENON"], ["MAGNETIC SHRAPNEL", "ASTRO-BISMUTH + FERRO"], ["COLOR-CHARGED CIRCUIT", "NEON + QUARK"], ["ASPHYXIATION ZONE", "BROMINE + RADON"]], "biomes": [["THE SOOT WORKS", "CLOCKWORK FOUNDRIES", 9], ["BRINE AQUEDUCTS", "FLOODED CRYO-CHAMBERS", 12], ["VOLTAIC FOUNDRY", "HIGH-VOLTAGE GRID", 10], ["OBSIDIAN KILNS", "SCORCHED MAGMA FORGES", 8], ["THE AETHER CORE", "ROYAL REACTOR SANCTUM", 14]], "bosses": [[5, "IRON WARDEN"], [10, "THE CROWN WARDEN"], [15, "BRINE LEVIATHAN"], [20, "CRYO-MATRIARCH"], [25, "VOLT SOVEREIGN"], [30, "GRAND INQUISITOR"], [35, "MAGMA BEHEMOTH"], [40, "AETHER WEAVER"], [45, "OMEGA SENTINEL"], [50, "THE PRIME IGNITER"]]};
+const W=256,cv=document.getElementById('c');let H=224,ctx=cv.getContext('2d');
 function fit(){const s=Math.max(1,Math.min(innerWidth/W,4));const k=s>=2?Math.floor(s):s;cv.style.width=W*k+'px';cv.style.height=H*k+'px';}
-addEventListener('resize',fit);fit();
+addEventListener('resize',fit);
 function tw(s,sc=1){return s.length*6*sc-sc;}
-function text(s,x,y,c,sc=1){s=String(s).toUpperCase();ctx.fillStyle=PAL[c];let cx=Math.round(x);for(const ch of s){const g=FONT[ch];if(g)for(let r=0;r<5;r++){const b=g[r];for(let i=0;i<5;i++)if(b&(16>>i))ctx.fillRect(cx+i*sc,y+r*sc,sc,sc);}cx+=6*sc;}}
+let X=ctx;
+function text(s,x,y,c,sc=1){s=String(s).toUpperCase();X.fillStyle=PAL[c];let cx=Math.round(x);for(const ch of s){const g=FONT[ch];if(g)for(let r=0;r<5;r++){const b=g[r];for(let i=0;i<5;i++)if(b&(16>>i))X.fillRect(cx+i*sc,y+r*sc,sc,sc);}cx+=6*sc;}}
 function textC(s,y,c,sc=1,sh=-1){const x=Math.round((W-tw(s,sc))/2);if(sh>=0)text(s,x+sc,y+sc,sh,sc);text(s,x,y,c,sc);}
-function rect(x,y,w,h,c){ctx.fillStyle=PAL[c];ctx.fillRect(Math.round(x),Math.round(y),w,h);}
+function rect(x,y,w,h,c){X.fillStyle=PAL[c];X.fillRect(Math.round(x),Math.round(y),w,h);}
+function wrap(s,maxw){const out=[];let line='';for(const w of s.split(' ')){const t=line?line+' '+w:w;if(tw(t)>maxw&&line){out.push(line);line=w;}else line=t;}if(line)out.push(line);return out;}
 const ua=navigator.userAgent;
 const os=/Windows/i.test(ua)?0:(/Linux|X11/i.test(ua)&&!/Android/i.test(ua))?1:-1;
 const BTN=[{t:'WINDOWS',s:'SETUP.EXE  AUTO-UPDATES',u:D+'CinderGear-Setup.exe',x:28,y:104,w:200,h:30},
@@ -34,62 +80,96 @@ const BTN=[{t:'WINDOWS',s:'SETUP.EXE  AUTO-UPDATES',u:D+'CinderGear-Setup.exe',x
 const LINKS=[{t:'.DEB',u:D+'CinderGear-linux-x64.deb'},{t:'ALL RELEASES',u:R},{t:'SOURCE',u:'https://github.com/FriiBerd-Development/CinderGear'}];
 LINKS.forEach(l=>{l.w=tw(l.t);l.y=178;l.h=7;});
 LINKS[0].x=40;LINKS[1].x=Math.round((W-LINKS[1].w)/2);LINKS[2].x=W-40-LINKS[2].w;
+// ---------- layout: static content is baked once, dynamic bits are redrawn each frame ----------
+const FL=DATA.fl,CATC={flame:9,special:14,liquid:12,gas:11};
+const atlas=new Image();atlas.src='shots/flames.png';
 const SH=[['title','START SCREEN: THREE MODES'],['select','PICK FROM 36 FLAMES'],['play1','FUEL IS HEALTH AND AMMO'],['play2','THREE ABILITIES PER FLAME'],['shop','TINKER SHOP BETWEEN FLOORS']].map(a=>{const i=new Image();i.src='shots/'+a[0]+'.png';return{i,c:a[1]};});
-let slide=0,auto=0;const SY=352,AR=[{x:2,y:SY+100,w:12,h:24,d:-1},{x:W-14,y:SY+100,w:12,h:24,d:1}];
-const FEAT=[[8,'50 FLOORS, BOSSES, ABYSS'],[9,'36 FLAMES, 3 ABILITIES EACH'],[10,'ROGUELIKE AND FAST PACED MODES'],[11,'LAN CO-OP WITH DUO COMBOS'],[12,'MAP BUILDER AND MAP LAB'],[14,'FUEL IS BOTH HEALTH AND AMMO']];
-function head(s,y){textC(s,y,10,1,2);rect(28,y+8,W-56,1,4);}
+const stat=[],dyn=[];let Y=212,slide=0,auto=0,gsel=0,SY=0,GY=0,B2=[],AR=[];
+const gap=n=>{Y+=n;};
+function head(s){Y+=8;stat.push(((y)=>()=>{textC(s,y,10,1,2);rect(28,y+8,W-56,1,4);})(Y));Y+=20;}
+function para(s,c=6,x=20,w=216){for(const l of wrap(s,w)){stat.push(((y,l)=>()=>text(l,x,y,c))(Y,l));Y+=9;}Y+=4;}
+function bullets(a){a.forEach((s,i)=>{const col=[8,9,10,11,12,14][i%6];for(const[k,l]of wrap(s,200).entries()){stat.push(((y,l,k)=>()=>{if(!k)rect(22,y+1,5,5,col);text(l,34,y,6);})(Y,l,k));Y+=9;}Y+=3;});Y+=3;}
+function card(t,c,s){const ls=wrap(s,196),h=24+ls.length*9;stat.push(((y,h,ls)=>()=>{rect(18,y-2,220,h+4,5);rect(20,y,216,h,1);rect(20,y,216,2,c);text(t,28,y+7,c,1);ls.forEach((l,i)=>text(l,28,y+18+i*9,6));})(Y,h,ls));Y+=h+10;}
+function layout(){
+  for(const c of DATA.C){const k=c[0];
+    if(k==='h')head(c[1]);
+    else if(k==='p')para(c[1]);
+    else if(k==='ul')bullets(c[1]);
+    else if(k==='card')card(c[1],c[2],c[3]);
+    else if(k==='flames'){GY=Y;const gy=Y;stat.push(()=>{for(let i=0;i<36;i++){const x=17+(i%6)*38,y=gy+Math.floor(i/6)*38;rect(x,y,34,34,CATC[FL[i].cat]);rect(x+1,y+1,32,32,0);}});Y+=6*38+4;
+      const iy=Y;dyn.push(()=>{const f=FL[gsel];for(let i=0;i<36;i++){const x=17+(i%6)*38,y=gy+Math.floor(i/6)*38;if(atlas.complete&&atlas.naturalWidth)X.drawImage(atlas,(i%6)*16,Math.floor(i/6)*16,16,16,x+1,y+1,32,32);if(i===gsel){rect(x-1,y-1,36,2,10);rect(x-1,y+33,36,2,10);rect(x-1,y-1,2,36,10);rect(x+34,y-1,2,36,10);}}
+        rect(17,iy,222,64,5);rect(18,iy+1,220,62,1);text(f.n,24,iy+6,CATC[f.cat],1);text(f.cat==='flame'?'FIRE':f.cat,W-24-tw(f.cat==='flame'?'FIRE':f.cat.toUpperCase()),iy+6,13);
+        wrap(f.d,208).slice(0,2).forEach((l,i)=>text(l,24,iy+17+i*9,6));
+        if(f.ab.length)f.ab.forEach((a,i)=>text((i+1)+' '+a,24,iy+36+i*9,i===2?10:7));else text('STARTER FLAME. NO ABILITIES',24,iy+38,13);});
+      Y+=72;}
+    else if(k==='duos'){DATA.duos.forEach(([n,p],i)=>{stat.push(((y)=>()=>{rect(20,y,3,14,[8,9,10,11,12,14,13,7][i]);text(n,28,y,7);text(p,28,y+8,13);})(Y));Y+=19;});Y+=4;}
+    else if(k==='biomes'){DATA.biomes.forEach(([n,d,a],i)=>{stat.push(((y)=>()=>{rect(20,y,10,14,a);rect(21,y+1,8,12,[1,1,2,0,1][i]);text('FLOORS '+(i*10+1)+'-'+(i*10+10),36,y,13);text(n,36,y+7,a);})(Y));Y+=19;});Y+=4;}
+    else if(k==='bosses'){DATA.bosses.forEach(([f,n])=>{stat.push(((y)=>()=>{text('FLOOR '+f,56,y,8);text(n,112,y,7);})(Y));Y+=10;});Y+=4;}
+    else if(k==='shots'){SY=Y;const sy=Y;stat.push(()=>{rect(0,sy,W,2,4);rect(0,sy+226,W,2,4);});
+      AR=[{x:2,y:sy+90,w:12,h:24,d:-1},{x:W-14,y:sy+90,w:12,h:24,d:1}];
+      dyn.push(()=>{const s=SH[slide];if(s.i.complete&&s.i.naturalWidth)X.drawImage(s.i,0,sy+2,W,224);
+        AR.forEach((a,i)=>{rect(a.x,a.y,a.w,a.h,0);rect(a.x,a.y,a.w,1,10);rect(a.x,a.y+a.h-1,a.w,1,10);text(i?'>':'<',a.x+3,a.y+9,10);});
+        rect(0,sy+232,W,20,0);textC(s.c,sy+234,7);for(let i=0;i<SH.length;i++)rect(W/2-SH.length*5+i*10,sy+246,6,3,i===slide?10:5);});
+      Y+=256;}
+    else if(k==='keys'){c[1].forEach(([a,b],i)=>{stat.push(((y)=>()=>{rect(20,y-1,216,9,i%2?0:1);text(a,24,y,10);text(b,W-24-tw(b),y,6);})(Y));Y+=10;});Y+=6;}
+    else if(k==='qa'){c[1].forEach(([q,a])=>{stat.push(((y)=>()=>text('Q: '+q,20,y,10))(Y));Y+=9;para('A: '+a,6,20,216);});}
+    else if(k==='cta'){head('GRAB IT');B2=[{t:'WINDOWS',u:BTN[0].u,x:28,y:Y,w:96,h:20},{t:'LINUX',u:BTN[1].u,x:132,y:Y,w:96,h:20}];Y+=34;
+      stat.push(((y)=>()=>textC('FREE AND OPEN SOURCE',y,5))(Y));Y+=14;
+      const ly=Y;LINKS2=[{t:'RELEASES',u:R},{t:'SOURCE CODE',u:LINKS[2].u},{t:'REPORT A BUG',u:LINKS[2].u+'/issues'}];let lx=20;LINKS2.forEach(l=>{l.w=tw(l.t);l.h=7;l.y=ly;});const tot=LINKS2.reduce((a,l)=>a+l.w,0),sp=(216-tot)/2;lx=20;LINKS2.forEach(l=>{l.x=Math.round(lx);lx+=l.w+sp;});Y+=24;}
+  }
+}
+let LINKS2=[];
+const all=()=>BTN.concat(LINKS,B2,LINKS2);
+layout();H=Y;cv.height=H;ctx=cv.getContext('2d');X=ctx;ctx.imageSmoothingEnabled=false;fit();
+// bake the static layer
+const bake=document.createElement('canvas');bake.width=W;bake.height=H;
+{const bx=bake.getContext('2d');X=bx;rect(0,0,W,H,0);for(let y=0;y<H;y+=16)for(let x=((y/16)&1)*16;x<W;x+=32)rect(x,y,16,16,1);bx.globalAlpha=.8;rect(0,0,W,H,0);bx.globalAlpha=1;stat.forEach(f=>f());X=ctx;}
 let sel=Math.max(0,os),t=0;
-const B2=[{t:'WINDOWS',u:BTN[0].u,x:28,y:SY+290,w:96,h:20},{t:'LINUX',u:BTN[1].u,x:132,y:SY+290,w:96,h:20}];
-const all=()=>BTN.concat(LINKS,B2);
-const FL=['......1.......','.....11.......','.....121......','....1221..1...','...12221.11...','...12231.121..','..122331.1221.','..1223331.1221','.12233331.1221','.12233431.1221','.1223344331221','.1223344332221','..12334433221.','..12233443321.','...122333321..','....1122211...'];
+const FLM=['......1.......','.....11.......','.....121......','....1221..1...','...12221.11...','...12231.121..','..122331.1221.','..1223331.1221','.12233331.1221','.12233431.1221','.1223344331221','.1223344332221','..12334433221.','..12233443321.','...122333321..','....1122211...'];
 const FC=[null,8,9,10,7];
-function flame(x,y,sc,ph){for(let r=0;r<FL.length;r++){const w=Math.round(Math.sin(t*6+r*.5+ph)*(r<8?1:0));for(let i=0;i<FL[r].length;i++){const v=FL[r][i];if(v!=='.')rect(x+(i+w)*sc,y+r*sc,sc,sc,FC[+v]);}}}
-const em=[];for(let i=0;i<46;i++)em.push({x:Math.random()*W,y:Math.random()*H,v:6+Math.random()*16,c:[8,9,9,10,2][i%5],p:Math.random()*6});
+function flame(x,y,sc,ph){for(let r=0;r<FLM.length;r++){const w=Math.round(Math.sin(t*6+r*.5+ph)*(r<8?1:0));for(let i=0;i<FLM[r].length;i++){const v=FLM[r][i];if(v!=='.')rect(x+(i+w)*sc,y+r*sc,sc,sc,FC[+v]);}}}
+const em=[];for(let i=0;i<46;i++)em.push({x:Math.random()*W,y:Math.random()*212,v:6+Math.random()*16,c:[8,9,9,10,2][i%5],p:Math.random()*6});
+function btn(b,on,rec,small){rect(b.x-2,b.y-2,b.w+4,b.h+4,on?10:5);rect(b.x,b.y,b.w,b.h,on?4:1);rect(b.x,b.y,b.w,2,on?9:13);
+  if(small){text(b.t,b.x+Math.round((b.w-tw(b.t,2))/2),b.y+6,on?7:6,2);return;}
+  text(b.t,b.x+(on?14:8),b.y+7,on?7:6,2);text(b.s,b.x+(on?14:8),b.y+21,on?15:13,1);
+  if(on&&Math.floor(t*3)%2===0)text('>',b.x+4,b.y+11,10,1);if(rec)text('YOUR PC',b.x+b.w-6-tw('YOUR PC'),b.y+7,11,1);}
 function draw(){
-  rect(0,0,W,H,0);
-  for(let y=0;y<H;y+=16)for(let x=((y/16)&1)*16;x<W;x+=32)rect(x,y,16,16,1);
-  ctx.globalAlpha=.8;rect(0,0,W,H,0);ctx.globalAlpha=1;
-  for(const e of em){const y=(e.y-t*e.v)%H,yy=y<0?y+H:y;rect(e.x+Math.sin(t*2+e.p)*4,yy,e.c===2?2:1,e.c===2?2:1,e.c);}
+  X.drawImage(bake,0,0);
+  // hero
+  ctx.save();ctx.beginPath();ctx.rect(0,0,W,212);ctx.clip();rect(0,0,W,212,0);for(let y=0;y<212;y+=16)for(let x=((y/16)&1)*16;x<W;x+=32)rect(x,y,16,16,1);ctx.globalAlpha=.8;rect(0,0,W,212,0);ctx.globalAlpha=1;
+  for(const e of em){const y=(e.y-t*e.v)%212,yy=y<0?y+212:y;rect(e.x+Math.sin(t*2+e.p)*4,yy,e.c===2?2:1,e.c===2?2:1,e.c);}
   flame(4,12,2,0);flame(W-4-28,12,2,2);
-  textC('CINDERGEAR',24,9,3,8);
-  textC('YOUR FLAME IS YOUR HEALTH AND YOUR AMMO',50,6);
-  textC('PIXEL ROGUELITE  36 FLAMES  CO-OP',62,13);
+  textC('CINDERGEAR',24,9,3,8);textC('YOUR FLAME IS YOUR HEALTH AND YOUR AMMO',50,6);textC('PIXEL ROGUELITE  36 FLAMES  CO-OP',62,13);
   textC('DOWNLOAD THE LATEST RELEASE',86,10);
-  BTN.forEach((b,i)=>{const on=sel===i,rec=os===i;
-    rect(b.x-2,b.y-2,b.w+4,b.h+4,on?10:5);rect(b.x,b.y,b.w,b.h,on?4:1);rect(b.x,b.y,b.w,2,on?9:13);
-    text(b.t,b.x+(on?14:8),b.y+7,on?7:6,2);
-    text(b.s,b.x+(on?14:8),b.y+21,on?15:13,1);
-    if(on&&Math.floor(t*3)%2===0)text('>',b.x+4,b.y+11,10,1);
-    if(rec)text('YOUR PC',b.x+b.w-6-tw('YOUR PC'),b.y+7,11,1);
-  });
+  BTN.forEach((b,i)=>btn(b,sel===i,os===i));
   LINKS.forEach((l,i)=>{const on=sel===BTN.length+i;text(l.t,l.x,l.y,on?10:13);if(on)rect(l.x,l.y+7,l.w,1,10);});
-  textC('W/S OR MOUSE  ENTER = GO',194,5);
-  head('FEATURES',222);
-  FEAT.forEach((f,i)=>{rect(22,247+i*12,5,5,f[0]);text(f[1],34,246+i*12,6);});
-  head('SCREENSHOTS',334);
-  const s=SH[slide];ctx.imageSmoothingEnabled=false;
-  
-  if(s.i.complete&&s.i.naturalWidth)ctx.drawImage(s.i,0,SY+10,W,224);
-  rect(0,SY+8,W,2,4);rect(0,SY+234,W,2,4);
-  AR.forEach((a,i)=>{rect(a.x,a.y+10,a.w,a.h,0);rect(a.x,a.y+10,a.w,1,10);rect(a.x,a.y+10+a.h-1,a.w,1,10);text(i?'>':'<',a.x+3,a.y+19,10);});
-  textC(s.c,SY+242,7);
-  for(let i=0;i<SH.length;i++)rect(W/2-SH.length*5+i*10,SY+256,6,3,i===slide?10:5);
-  head('GRAB IT',SY+276);
-  B2.forEach((b,i)=>{const on=sel===BTN.length+LINKS.length+i;rect(b.x-2,b.y-2,b.w+4,b.h+4,on?10:5);rect(b.x,b.y,b.w,b.h,on?4:1);rect(b.x,b.y,b.w,2,on?9:13);text(b.t,b.x+Math.round((b.w-tw(b.t,2))/2),b.y+6,on?7:6,2);});
-  textC('FREE AND OPEN SOURCE',SY+322,5);
+  textC('SCROLL DOWN FOR MORE',196,5);rect(W/2-3,205,7,1,13);rect(W/2-2,206,5,1,13);rect(W/2-1,207,3,1,13);
+  ctx.restore();
+  dyn.forEach(f=>f());
+  B2.forEach((b,i)=>btn(b,sel===BTN.length+LINKS.length+i,false,true));
+  LINKS2.forEach((l,i)=>{const on=sel===BTN.length+LINKS.length+B2.length+i;text(l.t,l.x,l.y,on?10:13);if(on)rect(l.x,l.y+7,l.w,1,10);});
+  drawCursor();
 }
 function go(i){const o=all()[i];if(o)location.href=o.u;}
 function pos(e){const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*W/r.width,(e.clientY-r.top)*H/r.height];}
 function hit(mx,my){const a=all();for(let i=0;i<a.length;i++){const b=a[i];if(mx>=b.x-3&&mx<=b.x+b.w+3&&my>=b.y-3&&my<=b.y+b.h+3)return i;}return-1;}
-cv.addEventListener('mousemove',e=>{const[x,y]=pos(e),i=hit(x,y);if(i>=0)sel=i;const ov=AR.some(a=>x>=a.x&&x<=a.x+a.w&&y>=a.y+10&&y<=a.y+10+a.h);cv.style.cursor=(i>=0||ov)?'pointer':'default';});
-cv.addEventListener('click',e=>{const[x,y]=pos(e),i=hit(x,y);if(i>=0){go(i);return;}
-  for(const a of AR)if(x>=a.x&&x<=a.x+a.w&&y>=a.y+10&&y<=a.y+10+a.h){slide=(slide+a.d+SH.length)%SH.length;auto=0;return;}
-  if(y>=SY+250&&y<=SY+264){const i=Math.floor((x-(W/2-SH.length*5))/10);if(i>=0&&i<SH.length){slide=i;auto=0;}}});
+function gridAt(x,y){const c=Math.floor((x-17)/38),r=Math.floor((y-GY)/38);if(c<0||c>5||r<0||r>5||(x-17)%38>34||(y-GY)%38>34)return-1;return r*6+c;}
+const CURSOR_MENU=['k........','kk.......','kyk......','kyyk.....','kyyyk....','kyyyyk...','kyyyyyk..','kyyyyyyk.','kyyyoookk','kyokyk...','kk.kyyk..','k..kyyk..','....kk...'];
+const mouse={x:0,y:0,in:false,over:false,down:false};
+const inDots=(x,y)=>SY&&y>=SY+244&&y<=SY+252&&x>=W/2-SH.length*5&&x<=W/2+SH.length*5;
+function drawCursor(){if(!mouse.in)return;const mx=Math.round(mouse.x),my=Math.round(mouse.y);
+  if(mouse.over){const cc=mouse.down?8:10;[[-3,0],[-2,0],[2,0],[3,0],[0,-3],[0,-2],[0,2],[0,3]].forEach(([a,b])=>rect(mx+a,my+b,1,1,cc));rect(mx,my,1,1,7);}
+  else{const fl=Math.floor(t*7.5)%2;for(let j=0;j<CURSOR_MENU.length;j++){const row=CURSOR_MENU[j];for(let i=0;i<row.length;i++){const ch=row[i];if(ch==='.')continue;rect(mx+i,my+j,1,1,ch==='k'?0:ch==='y'?10:ch==='o'?(fl?9:8):7);}}}}
+const inAR=(a,x,y)=>x>=a.x&&x<=a.x+a.w&&y>=a.y&&y<=a.y+a.h;
+cv.addEventListener('mousemove',e=>{const[x,y]=pos(e),i=hit(x,y);if(i>=0)sel=i;const g=gridAt(x,y);if(g>=0)gsel=g;mouse.x=x;mouse.y=y;mouse.in=true;mouse.over=i>=0||g>=0||inDots(x,y)||AR.some(a=>inAR(a,x,y));});
+cv.addEventListener('mouseleave',()=>{mouse.in=false;mouse.down=false;});
+cv.addEventListener('mousedown',()=>{mouse.down=true;});addEventListener('mouseup',()=>{mouse.down=false;});
+cv.addEventListener('click',e=>{const[x,y]=pos(e),i=hit(x,y);if(i>=0){go(i);return;}const g=gridAt(x,y);if(g>=0){gsel=g;return;}
+  for(const a of AR)if(inAR(a,x,y)){slide=(slide+a.d+SH.length)%SH.length;auto=0;return;}
+  if(y>=SY+244&&y<=SY+252){const i=Math.floor((x-(W/2-SH.length*5))/10);if(i>=0&&i<SH.length){slide=i;auto=0;}}});
 addEventListener('keydown',e=>{const n=all().length;
-  if(['ArrowDown','KeyS'].includes(e.code)){sel=(sel+1)%n;e.preventDefault();}
-  else if(['ArrowUp','KeyW'].includes(e.code)){sel=(sel+n-1)%n;e.preventDefault();}
-  else if(e.code==='ArrowLeft'||e.code==='ArrowRight'){slide=(slide+(e.code==='ArrowLeft'?-1:1)+SH.length)%SH.length;auto=0;e.preventDefault();}
-  else if(e.code==='Enter'||e.code==='Space'){go(sel);e.preventDefault();}});
+  if(e.code==='ArrowLeft'||e.code==='ArrowRight'){slide=(slide+(e.code==='ArrowLeft'?-1:1)+SH.length)%SH.length;auto=0;e.preventDefault();}
+  else if(e.code==='Enter'&&document.activeElement===cv){go(sel);e.preventDefault();}});
 setInterval(()=>{if(++auto>=6){auto=0;slide=(slide+1)%SH.length;}},1000);
 let last=performance.now();
 (function loop(n){t+=Math.min(.1,(n-last)/1000);last=n;draw();requestAnimationFrame(loop);})(last);
