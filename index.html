@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>CinderGear - download</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="CinderGear: a pixel roguelite where your flame is your health and your ammo. Download for Windows or Linux.">
+<style>
+html,body{margin:0;background:#000}
+body{min-height:100vh}
+canvas{display:block;margin:0 auto;image-rendering:pixelated;image-rendering:crisp-edges;cursor:default;outline:none}
+.sr{position:absolute;left:-9999px}
+</style></head><body>
+<canvas id="c" width="256" height="700" tabindex="0"></canvas>
+<nav class="sr"><a href="https://github.com/FriiBerd-Development/CinderGear/releases/latest/download/CinderGear-Setup.exe">Download for Windows</a>
+<a href="https://github.com/FriiBerd-Development/CinderGear/releases/latest/download/CinderGear-linux-x64.AppImage">Download for Linux (AppImage)</a>
+<a href="https://github.com/FriiBerd-Development/CinderGear/releases/latest/download/CinderGear-linux-x64.deb">Download for Linux (.deb)</a>
+<a href="https://github.com/FriiBerd-Development/CinderGear/releases/latest">All releases</a>
+<a href="https://github.com/FriiBerd-Development/CinderGear">Source code</a></nav>
+<script>
+const R='https://github.com/FriiBerd-Development/CinderGear/releases/latest',D=R+'/download/';
+const PAL=['#000000','#1D2B53','#7E2553','#008751','#AB5236','#5F574F','#C2C3C7','#FFF1E8','#FF004D','#FFA300','#FFEC27','#00E436','#29ADFF','#83769C','#FF77A8','#FFCCAA'];
+const FONT={A:[14,17,31,17,17],B:[30,17,30,17,30],C:[15,16,16,16,15],D:[30,17,17,17,30],E:[31,16,30,16,31],F:[31,16,30,16,16],G:[15,16,19,17,15],H:[17,17,31,17,17],I:[31,4,4,4,31],J:[7,2,2,18,12],K:[17,18,28,18,17],L:[16,16,16,16,31],M:[17,27,21,17,17],N:[17,25,21,19,17],O:[14,17,17,17,14],P:[30,17,30,16,16],Q:[14,17,21,18,13],R:[30,17,30,18,17],S:[15,16,14,1,30],T:[31,4,4,4,4],U:[17,17,17,17,14],V:[17,17,17,10,4],W:[17,17,21,27,17],X:[17,10,4,10,17],Y:[17,10,4,4,4],Z:[31,2,4,8,31],
+'0':[14,19,21,25,14],'1':[4,12,4,4,14],'2':[30,1,14,16,31],'3':[30,1,6,1,30],'4':[18,18,31,2,2],'5':[31,16,30,1,30],'6':[14,16,30,17,14],'7':[31,1,2,4,4],'8':[14,17,14,17,14],'9':[14,17,15,1,14],
+':':[0,4,0,4,0],'-':[0,0,14,0,0],'/':[1,2,4,8,16],'!':[4,4,4,0,4],'+':[0,4,14,4,0],'%':[25,26,4,11,19],'.':[0,0,0,0,4],',':[0,0,0,4,8],'?':[14,17,2,0,4],"'":[4,4,0,0,0],'>':[8,4,2,4,8],'<':[2,4,8,4,2],'[':[14,8,8,8,14],']':[14,2,2,2,14],'(':[2,4,4,4,2],')':[8,4,4,4,8],'&':[12,18,13,18,13],'=':[0,14,0,14,0],'~':[0,13,22,0,0],'_':[0,0,0,0,31]};
+const W=256,H=700,cv=document.getElementById('c'),ctx=cv.getContext('2d');
+function fit(){const s=Math.max(1,Math.min(innerWidth/W,4));const k=s>=2?Math.floor(s):s;cv.style.width=W*k+'px';cv.style.height=H*k+'px';}
+addEventListener('resize',fit);fit();
+function tw(s,sc=1){return s.length*6*sc-sc;}
+function text(s,x,y,c,sc=1){s=String(s).toUpperCase();ctx.fillStyle=PAL[c];let cx=Math.round(x);for(const ch of s){const g=FONT[ch];if(g)for(let r=0;r<5;r++){const b=g[r];for(let i=0;i<5;i++)if(b&(16>>i))ctx.fillRect(cx+i*sc,y+r*sc,sc,sc);}cx+=6*sc;}}
+function textC(s,y,c,sc=1,sh=-1){const x=Math.round((W-tw(s,sc))/2);if(sh>=0)text(s,x+sc,y+sc,sh,sc);text(s,x,y,c,sc);}
+function rect(x,y,w,h,c){ctx.fillStyle=PAL[c];ctx.fillRect(Math.round(x),Math.round(y),w,h);}
+const ua=navigator.userAgent;
+const os=/Windows/i.test(ua)?0:(/Linux|X11/i.test(ua)&&!/Android/i.test(ua))?1:-1;
+const BTN=[{t:'WINDOWS',s:'SETUP.EXE  AUTO-UPDATES',u:D+'CinderGear-Setup.exe',x:28,y:104,w:200,h:30},
+ {t:'LINUX',s:'APPIMAGE  X64',u:D+'CinderGear-linux-x64.AppImage',x:28,y:140,w:200,h:30}];
+const LINKS=[{t:'.DEB',u:D+'CinderGear-linux-x64.deb'},{t:'ALL RELEASES',u:R},{t:'SOURCE',u:'https://github.com/FriiBerd-Development/CinderGear'}];
+LINKS.forEach(l=>{l.w=tw(l.t);l.y=178;l.h=7;});
+LINKS[0].x=40;LINKS[1].x=Math.round((W-LINKS[1].w)/2);LINKS[2].x=W-40-LINKS[2].w;
+const SH=[['title','START SCREEN: THREE MODES'],['select','PICK FROM 36 FLAMES'],['play1','FUEL IS HEALTH AND AMMO'],['play2','THREE ABILITIES PER FLAME'],['shop','TINKER SHOP BETWEEN FLOORS']].map(a=>{const i=new Image();i.src='shots/'+a[0]+'.png';return{i,c:a[1]};});
+let slide=0,auto=0;const SY=352,AR=[{x:2,y:SY+100,w:12,h:24,d:-1},{x:W-14,y:SY+100,w:12,h:24,d:1}];
+const FEAT=[[8,'50 FLOORS, BOSSES, ABYSS'],[9,'36 FLAMES, 3 ABILITIES EACH'],[10,'ROGUELIKE AND FAST PACED MODES'],[11,'LAN CO-OP WITH DUO COMBOS'],[12,'MAP BUILDER AND MAP LAB'],[14,'FUEL IS BOTH HEALTH AND AMMO']];
+function head(s,y){textC(s,y,10,1,2);rect(28,y+8,W-56,1,4);}
+let sel=Math.max(0,os),t=0;
+const B2=[{t:'WINDOWS',u:BTN[0].u,x:28,y:SY+290,w:96,h:20},{t:'LINUX',u:BTN[1].u,x:132,y:SY+290,w:96,h:20}];
+const all=()=>BTN.concat(LINKS,B2);
+const FL=['......1.......','.....11.......','.....121......','....1221..1...','...12221.11...','...12231.121..','..122331.1221.','..1223331.1221','.12233331.1221','.12233431.1221','.1223344331221','.1223344332221','..12334433221.','..12233443321.','...122333321..','....1122211...'];
+const FC=[null,8,9,10,7];
+function flame(x,y,sc,ph){for(let r=0;r<FL.length;r++){const w=Math.round(Math.sin(t*6+r*.5+ph)*(r<8?1:0));for(let i=0;i<FL[r].length;i++){const v=FL[r][i];if(v!=='.')rect(x+(i+w)*sc,y+r*sc,sc,sc,FC[+v]);}}}
+const em=[];for(let i=0;i<46;i++)em.push({x:Math.random()*W,y:Math.random()*H,v:6+Math.random()*16,c:[8,9,9,10,2][i%5],p:Math.random()*6});
+function draw(){
+  rect(0,0,W,H,0);
+  for(let y=0;y<H;y+=16)for(let x=((y/16)&1)*16;x<W;x+=32)rect(x,y,16,16,1);
+  ctx.globalAlpha=.8;rect(0,0,W,H,0);ctx.globalAlpha=1;
+  for(const e of em){const y=(e.y-t*e.v)%H,yy=y<0?y+H:y;rect(e.x+Math.sin(t*2+e.p)*4,yy,e.c===2?2:1,e.c===2?2:1,e.c);}
+  flame(4,12,2,0);flame(W-4-28,12,2,2);
+  textC('CINDERGEAR',24,9,3,8);
+  textC('YOUR FLAME IS YOUR HEALTH AND YOUR AMMO',50,6);
+  textC('PIXEL ROGUELITE  36 FLAMES  CO-OP',62,13);
+  textC('DOWNLOAD THE LATEST RELEASE',86,10);
+  BTN.forEach((b,i)=>{const on=sel===i,rec=os===i;
+    rect(b.x-2,b.y-2,b.w+4,b.h+4,on?10:5);rect(b.x,b.y,b.w,b.h,on?4:1);rect(b.x,b.y,b.w,2,on?9:13);
+    text(b.t,b.x+(on?14:8),b.y+7,on?7:6,2);
+    text(b.s,b.x+(on?14:8),b.y+21,on?15:13,1);
+    if(on&&Math.floor(t*3)%2===0)text('>',b.x+4,b.y+11,10,1);
+    if(rec)text('YOUR PC',b.x+b.w-6-tw('YOUR PC'),b.y+7,11,1);
+  });
+  LINKS.forEach((l,i)=>{const on=sel===BTN.length+i;text(l.t,l.x,l.y,on?10:13);if(on)rect(l.x,l.y+7,l.w,1,10);});
+  textC('W/S OR MOUSE  ENTER = GO',194,5);
+  head('FEATURES',222);
+  FEAT.forEach((f,i)=>{rect(22,247+i*12,5,5,f[0]);text(f[1],34,246+i*12,6);});
+  head('SCREENSHOTS',334);
+  const s=SH[slide];ctx.imageSmoothingEnabled=false;
+  
+  if(s.i.complete&&s.i.naturalWidth)ctx.drawImage(s.i,0,SY+10,W,224);
+  rect(0,SY+8,W,2,4);rect(0,SY+234,W,2,4);
+  AR.forEach((a,i)=>{rect(a.x,a.y+10,a.w,a.h,0);rect(a.x,a.y+10,a.w,1,10);rect(a.x,a.y+10+a.h-1,a.w,1,10);text(i?'>':'<',a.x+3,a.y+19,10);});
+  textC(s.c,SY+242,7);
+  for(let i=0;i<SH.length;i++)rect(W/2-SH.length*5+i*10,SY+256,6,3,i===slide?10:5);
+  head('GRAB IT',SY+276);
+  B2.forEach((b,i)=>{const on=sel===BTN.length+LINKS.length+i;rect(b.x-2,b.y-2,b.w+4,b.h+4,on?10:5);rect(b.x,b.y,b.w,b.h,on?4:1);rect(b.x,b.y,b.w,2,on?9:13);text(b.t,b.x+Math.round((b.w-tw(b.t,2))/2),b.y+6,on?7:6,2);});
+  textC('FREE AND OPEN SOURCE',SY+322,5);
+}
+function go(i){const o=all()[i];if(o)location.href=o.u;}
+function pos(e){const r=cv.getBoundingClientRect();return[(e.clientX-r.left)*W/r.width,(e.clientY-r.top)*H/r.height];}
+function hit(mx,my){const a=all();for(let i=0;i<a.length;i++){const b=a[i];if(mx>=b.x-3&&mx<=b.x+b.w+3&&my>=b.y-3&&my<=b.y+b.h+3)return i;}return-1;}
+cv.addEventListener('mousemove',e=>{const[x,y]=pos(e),i=hit(x,y);if(i>=0)sel=i;const ov=AR.some(a=>x>=a.x&&x<=a.x+a.w&&y>=a.y+10&&y<=a.y+10+a.h);cv.style.cursor=(i>=0||ov)?'pointer':'default';});
+cv.addEventListener('click',e=>{const[x,y]=pos(e),i=hit(x,y);if(i>=0){go(i);return;}
+  for(const a of AR)if(x>=a.x&&x<=a.x+a.w&&y>=a.y+10&&y<=a.y+10+a.h){slide=(slide+a.d+SH.length)%SH.length;auto=0;return;}
+  if(y>=SY+250&&y<=SY+264){const i=Math.floor((x-(W/2-SH.length*5))/10);if(i>=0&&i<SH.length){slide=i;auto=0;}}});
+addEventListener('keydown',e=>{const n=all().length;
+  if(['ArrowDown','KeyS'].includes(e.code)){sel=(sel+1)%n;e.preventDefault();}
+  else if(['ArrowUp','KeyW'].includes(e.code)){sel=(sel+n-1)%n;e.preventDefault();}
+  else if(e.code==='ArrowLeft'||e.code==='ArrowRight'){slide=(slide+(e.code==='ArrowLeft'?-1:1)+SH.length)%SH.length;auto=0;e.preventDefault();}
+  else if(e.code==='Enter'||e.code==='Space'){go(sel);e.preventDefault();}});
+setInterval(()=>{if(++auto>=6){auto=0;slide=(slide+1)%SH.length;}},1000);
+let last=performance.now();
+(function loop(n){t+=Math.min(.1,(n-last)/1000);last=n;draw();requestAnimationFrame(loop);})(last);
+</script></body></html>
